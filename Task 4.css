@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', serif;
+    margin: 0;
+    /* Removing margin to avoid potential gaps */
+    padding: 20px;
+    /* Using padding for spacing */
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0;
+}
+
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+aside {
+    float: left;
+    width: 30%;
+    background-color: #ffccff;
+    /* Pink */
+    padding: 20px;
+    height: auto;
+    /* Auto height for dynamic content */
+    min-height: 400px;
+    color: black;
+    margin: 0;
+    /* Ensure no margin */
+}
+
+article {
+    float: left;
+    /* Changed from right to left to ensure they touch */
+    width: 70%;
+    background-color: #ff9999;
+    /* Salmon */
+    padding: 20px;
+    height: auto;
+    /* Auto height for images */
+    min-height: 400px;
+    color: black;
+    margin: 0;
+    /* Ensure no margin */
+}
+
+aside h2,
+article h2 {
+    margin-top: 0;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+footer {
+    padding-top: 20px;
+    clear: both;
+    font-weight: bold;
+}
+
+/* Dynamic Images */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+    /* Removed border */
+}
+
+@media screen and (max-width: 700px) {
+
+    article,
+    aside {
+        width: 100%;
+        float: none;
+    }
+
+    footer {
+        display: none;
+    }
+}

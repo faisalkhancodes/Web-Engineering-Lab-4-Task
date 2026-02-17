@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', serif;
+    margin: 20px;
+    padding: 0;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0;
+    /* Aligned left by default, black by default */
+}
+
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+aside {
+    float: left;
+    width: 30%;
+    background-color: #ffccff;
+    /* Pink */
+    padding: 20px;
+    height: 400px;
+    /* Fixed height for visualization */
+    color: black;
+}
+
+article {
+    float: right;
+    width: 70%;
+    background-color: #ff9999;
+    /* Salmon */
+    padding: 20px;
+    height: 400px;
+    /* Fixed height to match sidebar */
+    color: black;
+}
+
+aside h2,
+article h2 {
+    margin-top: 0;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+footer {
+    padding-top: 20px;
+    clear: both;
+    font-weight: bold;
+}
